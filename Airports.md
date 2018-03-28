@@ -1,7 +1,7 @@
 
 # Airports
 
-This is a list of the airports that are actually improuved.
+This is a list of the airports that are actually improved.
 
 * EBAV - Avernas
 * EBAW - Antwerp Deurne
