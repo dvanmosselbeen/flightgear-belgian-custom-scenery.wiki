@@ -1,21 +1,21 @@
 
 # Airports
 
-This is a list of the airports that are actually changed.
+This is a list of the airports that are actually improuved.
 
-* EBAV - 
-* EBAW - 
+* EBAV - Avernas
+* EBAW - Antwerp Deurne
 * EBBR - Brussels Airport
-* EBBY - 
-* EBBZ - 
-* EBCF - 
+* EBBY - Baisy-Thy
+* EBBZ - Buzet
+* EBCF - Cerfontaine
 * EBCI - Brussels South (Charleroi)
-* EBFS - 
+* EBFS - Florennes
 * EBBG - Grimbergen
-* EBGG - 
-* EBLE - 
+* EBGG - Geraarsbergen Overboelare
+* EBLE - Sanicole
 * EBOS - Oostende
-* EBSG - 
-* EBSP - 
-* EBSW -
-* EBTY - 
+* EBSG - St. Ghislain
+* EBSP - Spa
+* EBSW - Sint-Pieters-Leeuw (Heliport)
+* EBTY - Tournai Maubray
