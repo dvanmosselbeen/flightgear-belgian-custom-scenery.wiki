@@ -5,7 +5,8 @@ This repository contains custom scenery about the region of Belgium for the Flig
 For the list of airports, see the dedicated wiki [Airports](./airports) page.
 
 # Download
-You can download this scenery in a zip file, or clone the repository.
+You can [download this scenery in a zip file](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/archive/master.zip), or clone the git repository.
+
 We strongly recommend to clone this repository as this would be easier to get your local copy up to date.
 
 # Setup
