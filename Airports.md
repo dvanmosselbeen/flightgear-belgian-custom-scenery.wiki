@@ -1,7 +1,7 @@
 
 # Airports
 
-This is a list of the airports that are actually improved.
+This is a list of the airports that are actually improved in this scenery.
 
 * EBAV - Avernas
 * EBAW - Antwerp Deurne
