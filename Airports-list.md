@@ -3,7 +3,7 @@
 
 This is a list of the airports that are actually improved in this scenery.
 
-* EBAV - Avernas
+* [EBAV](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/EBAV---Avernas) - Avernas
 * EBAW - Antwerp Deurne
 * EBBR - Brussels Airport
 * EBBY - Baisy-Thy
