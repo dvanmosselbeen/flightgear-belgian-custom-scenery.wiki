@@ -1,6 +1,6 @@
 # Screenshots
 
-![EBAV 001](../screenshots/fgfs-EBAV-001.png)
+![EBAV 001](../../screenshots/fgfs-EBAV-001.png)
 
 # Resources
 * https://en.wikipedia.org/wiki/Avernas-le-Bauduin_Airport
