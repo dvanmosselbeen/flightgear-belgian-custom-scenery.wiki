@@ -2,7 +2,7 @@ Welcome to the https-github.com-dvanmosselbeen-flightgear-belgian-custom-scenery
 
 This repository contains custom scenery about the region of Belgium for the FlightGear Flight simulator. You can get more information about FlightGear on: http://www.flightgear.org
 
-For the list of airports, see the dedicated wiki [Airports](./airports) page.
+For the list of airports that has been improved in this scenery, please, see the dedicated wiki [Airports](./airports) page.
 
 # Download
 You can [download this scenery in a zip file](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/archive/master.zip), or clone the git repository.
