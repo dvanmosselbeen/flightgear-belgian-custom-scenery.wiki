@@ -1,7 +1,7 @@
 
 # Airports
 
-This is a list of the airports that are actually improved in this scenery.
+This is the list of airports that are actually improved in this scenery.
 For now there is no information and no screenshots. Feel free to add or send some screenshots.
 
 * [EBAV](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/EBAV---Avernas) - Avernas
