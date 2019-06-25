@@ -18,5 +18,5 @@ For now there is no information and no screenshots. Feel free to add or send som
 * EBOS - Oostende
 * [EBSG](./EBSG---St.-Ghislain) - St. Ghislain
 * EBSP - Spa
-* EBSW - Sint-Pieters-Leeuw (Heliport)
+* [EBSW](./EBSW---Sint-Pieters-Leeuw-(Heliport)) - Sint-Pieters-Leeuw (Heliport)
 * EBTY - Tournai Maubray
