@@ -1,6 +1,6 @@
-Actually at this stage there is only the bare blocks of this airfield. We have build 8 buildings for this airfield but still need to work on optimizing the objects and do the texturing part.
+The airfield is available in FlightGear and it looks very good. However there's no buildings yet available in FGFS. Draw already 8 basic buildings but still need to add them in the scenery.
 
-*There seems to be an issue with the airport data. FlightGear doesn't know about this EBZW airfield. Need to figure out what happen.*
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBZW_01.png "EBZW")
 
 # RESOURCES
 
