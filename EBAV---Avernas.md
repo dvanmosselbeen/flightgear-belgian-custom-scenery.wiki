@@ -1,6 +1,7 @@
-# SCREENSHOTS
+**FIXME: The landing field is missing in latest FGFS.**
 
-![EBAV 001](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/fgfs-EBAV-001.png)
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBAV_01.png "EBAV")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBAV_02.png "EBAV")
 
 # Resources
 * https://en.wikipedia.org/wiki/Avernas-le-Bauduin_Airport
