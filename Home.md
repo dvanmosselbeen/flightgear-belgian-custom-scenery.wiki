@@ -36,3 +36,10 @@ git pull
 There's nothing to setup. You will only have to tell FlightGear to look up for this particular scenery. Telling FlightGear to use this scenery depend on the tools you use (if you use the graphical launcher or start up FlightGear from the command line).
 
 On the website or the wiki of FlightGear you will find detailed information on how to tell FGFS to lookup for sceneries.
+
+# Contribute to this scenery
+
+You can easily contribute to this project in different ways. There is a dedicated repository which contains all the source files used to create this scenery. This way it should be easy to learn "by watching".
+
+* Take a closer look to the dedicated [flightgear-belgian-custom-scenery-src](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery-src) source repository which contains all source files.
+* Take also a look to the [dedicated Wiki page on the source repository](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery-src/wiki).
