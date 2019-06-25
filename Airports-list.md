@@ -4,7 +4,7 @@
 This is the list of airports that are actually improved in this scenery.
 For now there is no information and no screenshots. Feel free to add or send some screenshots.
 
-* [EBAV](../EBAV---Avernas) - Avernas
+* [EBAV](./EBAV---Avernas) - Avernas
 * EBAW - Antwerp Deurne
 * EBBR - Brussels Airport
 * EBBY - Baisy-Thy
@@ -16,7 +16,7 @@ For now there is no information and no screenshots. Feel free to add or send som
 * EBGG - Geraarsbergen Overboelare
 * EBLE - Sanicole
 * EBOS - Oostende
-* [EBSG](../EBSG---St.-Ghislain) - St. Ghislain
+* [EBSG](./EBSG---St.-Ghislain) - St. Ghislain
 * EBSP - Spa
 * EBSW - Sint-Pieters-Leeuw (Heliport)
 * EBTY - Tournai Maubray
