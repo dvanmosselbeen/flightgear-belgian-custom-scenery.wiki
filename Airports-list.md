@@ -6,6 +6,7 @@ For now there is no information and no screenshots. Feel free to add or send som
 
 * [EBAV](./EBAV---Avernas) - Avernas
 * EBAW - Antwerp Deurne
+* [EBBL](./EBBL---Kleine-Brogel) - Kleine-Brogel
 * EBBR - Brussels Airport
 * EBBY - Baisy-Thy
 * EBBZ - Buzet
@@ -20,3 +21,4 @@ For now there is no information and no screenshots. Feel free to add or send som
 * EBSP - Spa
 * [EBSW](./EBSW---Sint-Pieters-Leeuw-(Heliport)) - Sint-Pieters-Leeuw (Heliport)
 * EBTY - Tournai Maubray
+* EBZB - Zwartberg
