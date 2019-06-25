@@ -1,4 +1,4 @@
-This little heliport close to Brussels will give you an awesome experience.
+This little heliport close to Brussels will give you an awesome experience at flying with your helicopter. You're in between Brussels and the military airbase of Beauvechain.
 
 Take off close to Brussels and visit the whole city with your awesome heli !
 
