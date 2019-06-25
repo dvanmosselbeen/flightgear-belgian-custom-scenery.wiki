@@ -1,4 +1,4 @@
-# Screenshots
+# SCREENSHOTS
 
 ![EBAV 001](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/fgfs-EBAV-001.png)
 
