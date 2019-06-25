@@ -19,6 +19,7 @@ This is the list of Belgian airports that are actually improved in this scenery.
 * [EBLE](./EBLE---Sanicole) - Sanicole
 * [EBOS](./EBOS---Oostende) - Oostende
 * [EBSG](./EBSG---St.-Ghislain) - St. Ghislain
+* [EBSL](./EBSL---Zutendaal) - Zutendaal
 * [EBSP](./EBSP---Spa) - Spa
 * [EBSW](./EBSW---Sint-Pieters-Leeuw-(Heliport)) - Sint-Pieters-Leeuw (Heliport)
 * [EBTY](./EBTY---Tournai-Maubray) - Tournai Maubray
