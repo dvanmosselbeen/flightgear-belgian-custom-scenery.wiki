@@ -4,4 +4,4 @@ The airfield is available in FlightGear and it looks very good. However there's 
 
 # Resources
 
-https://www.spa-aviation.be
+* https://www.spa-aviation.be
