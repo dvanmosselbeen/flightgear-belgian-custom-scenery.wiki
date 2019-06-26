@@ -1,12 +1,14 @@
 EBBZ is a very little airfield. Where you can practice different types of light sport aviation activities.
 
-This airfield is very close to the [EBBY (Baisy Thy)](./EBBY---Baisy-Thy) airfield. I recommend to play arround and try some EBTY to EBBY.
-
-**FIXME: The landing field is missing in latest FGFS. Some objects are also sunk into the ground.**
+This airfield is very close to the [EBBY (Baisy Thy)](./EBBY---Baisy-Thy) airfield. I recommend to play around and try some EBBZ to EBBY.
 
 ![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBZ_01.png "EBBZ")
 ![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBZ_02.png "EBBZ")
 ![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBZ_03.png "EBBZ")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBZ_04.png "EBBZ")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBZ_05.png "EBBZ")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBZ_06.png "EBBZ")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBZ_07.png "EBBZ")
 
 # RESOURCES
 
