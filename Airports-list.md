@@ -7,6 +7,7 @@ This is the list of Belgian airports that are actually improved in this scenery.
 
 * [EBAV](./EBAV---Avernas) - Avernas
 * [EBAW](./EBAW---Antwerp-Deurne) - Antwerp Deurne
+* [EBBE](./EBBE-Bauchevain) - Bauchevain
 * [EBGB](./EBGB---Grimbergen) - Grimbergen
 * [EBBL](./EBBL---Kleine-Brogel) - Kleine-Brogel
 * [EBBR](./EBBR---Brussels-Airport) - Brussels Airport
