@@ -1,6 +1,8 @@
 EBBZ is a very little airfield. Where you can practice different types of light sport aviation activities.
 
-This airfield is very close to the [EBBY (Baisy Thy)](./EBBY---Baisy-Thy) airfield. I recommend to play around and try some EBBZ to EBBY.
+This airfield is very close to the [EBBY (Baisy Thy)](./EBBY---Baisy-Thy) airfield. I recommend to play around and try some EBBZ to EBBY flights.
+
+i'm proud to tell that i already did a few real life flights there. Even more if i tell you that it was with the big boss :)
 
 ![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBZ_01.png "EBBZ")
 ![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBZ_02.png "EBBZ")
