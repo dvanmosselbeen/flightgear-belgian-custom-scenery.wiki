@@ -8,6 +8,8 @@ For the list of improved airports in this scenery, please, see the dedicated wik
 
 # Important note
 
+**THIS REPOSITORY IS ONLY A SORT OF TEMP BACKUP SYSTEM AND THE GOAL IS TO GET ALL MY CUSTOM MADE SCENERY FOR BELGIUM PUSHED INTO THE FLIGHTGEAR SCENERY DATABASE. SINCE MORE OR LESS APRIL 2015, THE FLIGHTGEAR SCENERY DATABASE GOT UPDATED WITH MY SCENERY. HOWEVER NOT ALL OBJECTS WHERE SYNCHRONIZED WITH THE SCENERY DATABASE. THE FLIGHTGEAR SCENERY DATABASE ALSO GOT A FEW GLITCHES ATM THAT NEEDS TO BE FIXED. FOR NOW, THIS REPOSITORY IS THE MOST UP TO DATE BELGIAN SCENERY. FEEL FREE TO JOIN ME TO MAKE BELGIUM LOOK BETTER.**
+
 As of now, 28 March 2018, the old subversion repository [1] has been imported to GitHub. From now you can ignore the read-only repository located on Gitorious. The repository on GitHub will have the most recent version.
 
 [1] https://gitorious.org/dvanmosselbeen/flightgear-custom-scenery/?p=dvanmosselbeen:flightgear-custom-scenery.git
