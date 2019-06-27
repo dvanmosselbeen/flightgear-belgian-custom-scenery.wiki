@@ -5,8 +5,8 @@ This is the list of Belgian airports that are actually improved in this scenery.
 
 *We are currently busy working on to document this scenery. The list here is the list of improved airports i made, even if the airport listed here has no dedicated page nor screenshots. Feel free to email screenshots :)*
 
-* [EBAL](EBAL-Aalst-Hospital-Helistrip-Heliport) - Aalst Hospital helistrip. (Comming soon)
-* [EBAV](./EBAV---Avernas) - Avernas
+* [EBAL](./EBAL-(Aalst-Hospital-Helistrip-Heliport)) - Aalst Hospital helistrip. (Comming soon)
+* [EBAV](./EBAV-(Avernas)) - Avernas
 * [EBAW](./EBAW---Antwerp-Deurne) - Antwerp Deurne
 * [EBBE](./EBBE-Bauchevain) - Bauchevain
 * [EBGB](./EBGB---Grimbergen) - Grimbergen
