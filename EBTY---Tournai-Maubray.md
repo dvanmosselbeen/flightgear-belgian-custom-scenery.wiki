@@ -6,6 +6,7 @@ EBTY is a little airfield. Completely modeled for FGFS.
 
 # Resources
 
-* https://tournai-air-club.eu/
+* http://www.tournai-air-club.eu - TAC (Tournai Air Club) website
+* http://tournai-air-club.blogspot.com/ - TAC blog
 * https://skyvector.com/airport/EBTY/Tournai-Maubray-Airport
 * https://en.wikipedia.org/wiki/Maubray_Airport
