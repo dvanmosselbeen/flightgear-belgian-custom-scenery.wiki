@@ -15,6 +15,7 @@ This is the list of Belgian airports that are actually improved in this scenery.
 * [EBBZ](./EBBZ-(Buzet)) - Buzet
 * [EBCF](./EBCF-(Cerfontaine)) - Cerfontaine
 * [EBCI](./EBCI-(Brussels-South-Charleroi)) - Brussels South (Charleroi)
+* [EBFN](./EBFN-(Koksijde)) - Koksijde
 * [EBFS](./EBFS-(Florennes)) - Florennes
 * [EBGB](./EBGB-(Grimbergen)) - Grimbergen
 * [EBGG](./EBGG-(Geraarsbergen-Overboelare)) - Geraarsbergen Overboelare
