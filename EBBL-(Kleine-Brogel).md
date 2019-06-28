@@ -1,10 +1,33 @@
 EBBL - Kleine Brogel is an militairy airbase
 
-*This airbase is pretty completed, however, many objects are half under the ground. Probably due a mismatch with the newer ground elevation data. So most of the objects at EBBL should be re positioned onto the ground level. I think we also lost the newer airport layout which has been re designed by another FGFS member (user Pensacola??)*
+*This airbase is pretty completed and the objects and their photorealistic
+textures are awesome, however, many objects are half under the ground. Probably
+due a mismatch with the newer ground elevation data. So most of the objects at
+EBBL should be re positioned onto the ground level. I think we also lost the
+newer airport layout which has been re designed by another FGFS member (user
+Pensacola??)*
 
 ![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBL_01.png "EBBL")
 ![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBL_02.png "EBBL")
 ![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBL_03.png "EBBL")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBL_04.png "EBBL")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBL_05.png "EBBL")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBL_06.png "EBBL")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBL_07.png "EBBL")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBL_08.png "EBBL")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBL_09.png "EBBL")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBL_10.png "EBBL")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBL_11.png "EBBL")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBL_12.png "EBBL")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBL_13.png "EBBL")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBL_14.png "EBBL")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBL_15.png "EBBL")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBL_16.png "EBBL")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBL_17.png "EBBL")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBL_18.png "EBBL")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBL_19.png "EBBL")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBL_20.png "EBBL")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBL_21.png "EBBL")
 
 # RESOURCES
 
