@@ -20,6 +20,11 @@ Know info:
 * X - Terminal 2
 * X - ...
 
+# Feature requests
+
+ * Building attached on T2 has been demolished and should be removed (source Isaak)
+ * Animated Jetways (Isaak)
+
 # Resources
 
 * https://skyvector.com/airport/EBBR/Brussels-Airport
