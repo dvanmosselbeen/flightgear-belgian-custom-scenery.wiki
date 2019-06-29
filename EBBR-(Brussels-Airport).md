@@ -20,24 +20,33 @@ Know info:
 * X - Terminal 2
 * X - ...
 
-The next photo's are of what is currently available in FGFS, however, there's way much more. .
-
-![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_01.png "EBBR")
-![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_02.png "EBBR")
-![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_03.png "EBBR")
-![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_04.png "EBBR")
-![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_05.png "EBBR")
-![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_06.png "EBBR")
-![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_07.png "EBBR")
-![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_08.png "EBBR")
-![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_09.png "EBBR")
-![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_10.png "EBBR")
-![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_11.png "EBBR")
-![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_12.png "EBBR")
-![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_13.png "EBBR")
-![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_14.png "EBBR")
-![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_15.png "EBBR")
-
 # Resources
 
 * https://skyvector.com/airport/EBBR/Brussels-Airport
+
+# Screenshots
+
+The next photo's are of what is currently available in FGFS, however, there's way much more. .
+
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_50.jpg "EBBR")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_01.jpg "EBBR")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_02.jpg "EBBR")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_03.jpg "EBBR")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_04.jpg "EBBR")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_05.jpg "EBBR")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_5b.jpg "EBBR")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_5c.jpg "EBBR")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_5d.jpg "EBBR")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_5e.jpg "EBBR")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_5f.jpg "EBBR")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_06.jpg "EBBR")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_07.jpg "EBBR")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_08.jpg "EBBR")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_09.jpg "EBBR")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_10.jpg "EBBR")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_11.jpg "EBBR")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_12.jpg "EBBR")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_13.jpg "EBBR")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_14.jpg "EBBR")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_15.jpg "EBBR")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_16.jpg "EBBR")
