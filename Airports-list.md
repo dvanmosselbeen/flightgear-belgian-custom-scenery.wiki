@@ -5,26 +5,26 @@ This is the list of Belgian airports that are actually improved in this scenery.
 
 *We are currently busy working on to document this scenery. The list here is the list of improved airports i made :)*
 
-* [EBAL](./EBAL-(Aalst-Hospital-Helistrip-Heliport)) - Aalst Hospital helistrip. (Comming soon)
-* [EBAV](./EBAV-(Avernas)) - Avernas
-* [EBAW](./EBAW-(Antwerp-Deurne)) - Antwerp Deurne
-* [EBBE](./EBBE-(Bauchevain)) - Bauchevain
-* [EBBL](./EBBL-(Kleine-Brogel)) - Kleine-Brogel
-* [EBBR](./EBBR-(Brussels-Airport)) - Brussels Airport
-* [EBBY](./EBBY-(Baisy-Thy)) - Baisy-Thy
-* [EBBZ](./EBBZ-(Buzet)) - Buzet
-* [EBCF](./EBCF-(Cerfontaine)) - Cerfontaine
-* [EBCI](./EBCI-(Brussels-South-Charleroi)) - Brussels South (Charleroi)
-* [EBFN](./EBFN-(Koksijde)) - Koksijde
-* [EBFS](./EBFS-(Florennes)) - Florennes
-* [EBGB](./EBGB-(Grimbergen)) - Grimbergen
+* [EBAL](./EBAL-(Aalst-Hospital-Helistrip-Heliport)) - Aalst Hospital helistrip. (Comming soon) (Blender draft model only)
+* [EBAV](./EBAV-(Avernas)) - Avernas (95% done)
+* [EBAW](./EBAW-(Antwerp-Deurne)) - Antwerp Deurne (90% done - Basic textures)
+* [EBBE](./EBBE-(Bauchevain)) - Bauchevain  (40% done - Only placed my generic hangar bunker)
+* [EBBL](./EBBL-(Kleine-Brogel)) - Kleine-Brogel (90% done)
+* [EBBR](./EBBR-(Brussels-Airport)) - Brussels Airport (75% done)
+* [EBBY](./EBBY-(Baisy-Thy)) - Baisy-Thy (95% done)
+* [EBBZ](./EBBZ-(Buzet)) - Buzet (95% done)
+* [EBCF](./EBCF-(Cerfontaine)) - Cerfontaine (85% done)
+* [EBCI](./EBCI-(Brussels-South-Charleroi)) - Brussels South (Charleroi) (40% done - very basic texturing)
+* [EBFN](./EBFN-(Koksijde)) - Koksijde (25% done - Base blocs only)
+* [EBFS](./EBFS-(Florennes)) - Florennes (25% done - Base blocs only)
+* [EBGB](./EBGB-(Grimbergen)) - Grimbergen (95% done)
 * [EBGG](./EBGG-(Geraarsbergen-Overboelare)) - Geraarsbergen Overboelare
 * [EBLE](./EBLE-(Sanicole)) - Sanicole
 * [EBLN](./EBLN-(Liernu)) - Liernu
-* [EBOS](./EBOS-(Oostende)) - Oostende
-* [EBSG](./EBSG-(St.-Ghislain)) - St. Ghislain
+* [EBOS](./EBOS-(Oostende)) - Oostende (60% done)
+* [EBSG](./EBSG-(St.-Ghislain)) - St. Ghislain (95% done)
 * [EBSL](./EBSL-(Zutendaal)) - Zutendaal
 * [EBSP](./EBSP-(Spa)) - Spa
-* [EBSW](./EBSW-(Sint-Pieters-Leeuw-Heliport)) - Sint-Pieters-Leeuw (Heliport)
-* [EBTY](./EBTY-(Tournai-Maubray)) - Tournai Maubray
+* [EBSW](./EBSW-(Sint-Pieters-Leeuw-Heliport)) - Sint-Pieters-Leeuw (Heliport) (95% done)
+* [EBTY](./EBTY-(Tournai-Maubray)) - Tournai Maubray (95% done)
 * [EBZW](./EBZW-(Zwartberg)) - Zwartberg
