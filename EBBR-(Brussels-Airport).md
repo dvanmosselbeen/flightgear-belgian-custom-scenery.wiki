@@ -1,12 +1,26 @@
-The EBBR airport is really massive in FlightGear. Around the EBBR airport you will find also a lot of buildings and other landmarks.
+The [EBBR](./EBBR-(Brussels-Airport)) Brussels airport is really massive in FlightGear. Around the [EBBR](./EBBR-(Brussels-Airport)) airport you will also find a huge amount of buildings and other landmarks. For example in the Brussels city you will find a lot of custom made buildings. If you know the city very good, you should recognize many buildings/landmarks and find your way without aircraft instruments :) Very close to [EBBR](./EBBR-(Brussels-Airport)) you have the [EBGB](./EBGB-(Grimbergen)) airfield and the [EBSW](./EBSW-(Sint-Pieters-Leeuw-Heliport)) heliport. In Brussels you have also a few spots where you can land with you helicopter. If you love to fly between buildings with a helicopter, then Brussels is your ideal fly zone. The EBBR Airport and Brussels and surround is probably the most dense zone available in FlightGear.
 
-From the EBBR airport you can quickly take some little flight to it's very close EBGB airfield.
+**This repository contains many more objects than what's currently available through TerraSync. Some parts of the [EBBR](./EBBR-(Brussels-Airport)) have been pushed to the TerraSync scenery server somewhere around 2015. The [EBBR](./EBBR-(Brussels-Airport)) airport has never been completely pushed it seems. The whole north and north west aren't available in FlightGear. There's also some glitches with flying objects in the TerraSync version.**
+
+From the [EBBR](./EBBR-(Brussels-Airport)) airport you can quickly take some little flight to it's very close [EBGB](./EBGB-(Grimbergen)) airfield.
+
+Nice trips:
+* **[EBSW](./EBSW-(Sint-Pieters-Leeuw-Heliport)) to [EBBR](./EBBR-(Brussels-Airport))**: Take the Bell helicopter. Take off from the beautiful [EBSW](./EBSW-(Sint-Pieters-Leeuw-Heliport)) heliport. Fly around Brussels and land  on [EBBR](./EBBR-(Brussels-Airport)). During your flight you can also take a look to the [EBGB](./EBGB-(Grimbergen)) airfield.
+* **[EBBR](./EBBR-(Brussels-Airport)) to [EBGB](./EBGB-(Grimbergen))**: Take a Cessna 172. Take off at [EBBR](./EBBR-(Brussels-Airport)) and fly arround Brussels and land on [EBGB](./EBGB-(Grimbergen)).
 
 Let's see the airport map:
 
 ![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_Airport_Map.jpg "EBBR Airport Map")
 
-The next photo's are of what is currently available in FGFS, however, there's way much more. Somewhere in 2015 someone have pushed parts of my scenery to the scenery database of FlightGear. The EBBR airport has never been completely pushed it seems. The whole north and north west aren't available in FlightGear. There's also some glitches with flying objects. Soon i will add up to date screenshots.
+_Want bigger map? Right click on the map and open in new window._
+
+Know info:
+* 4 - Control Tower
+* X - Terminal 1
+* X - Terminal 2
+* X - ...
+
+The next photo's are of what is currently available in FGFS, however, there's way much more. .
 
 ![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_01.png "EBBR")
 ![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBR_02.png "EBBR")
