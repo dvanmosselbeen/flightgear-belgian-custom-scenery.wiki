@@ -10,7 +10,7 @@ This is the list of Belgian airports that are actually improved in this scenery.
 * [EBAW](./EBAW-(Antwerp-Deurne)) - Antwerp Deurne (90% done - Basic textures)
 * [EBBE](./EBBE-(Bauchevain)) - Bauchevain  (40% done - Only placed my generic hangar bunker)
 * [EBBL](./EBBL-(Kleine-Brogel)) - Kleine-Brogel (90% done)
-* [EBBR](./EBBR-(Brussels-Airport)) - Brussels Airport (75% done)
+* [EBBR](./EBBR-(Brussels-Airport)) - Brussels Airport (75% done - Bloatware region - Also look to all these buildings in Brussels and landmark.)
 * [EBBY](./EBBY-(Baisy-Thy)) - Baisy-Thy (95% done)
 * [EBBZ](./EBBZ-(Buzet)) - Buzet (95% done)
 * [EBCF](./EBCF-(Cerfontaine)) - Cerfontaine (85% done)
