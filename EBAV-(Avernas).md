@@ -6,6 +6,10 @@
 
 Back in time when i started to develop this airfield, the runway wasn't in the apt.dat file. Used Taxidraw and made this tiny landingstrip. it and had send it. Now the runway is available with TerraSync :)
 
+# Recomended Aircrafts
+
+* Tecnam P92
+
 # Resources
 
 See my real life flight video with a Tecnam P92 at EBAV. Yes you saw it right, the 3 try to land was the good one (PS: i wasn't flying, but a student):
@@ -14,15 +18,13 @@ See my real life flight video with a Tecnam P92 at EBAV. Yes you saw it right, t
 
 Airfield related resources:
 
-* http://www.aero-hesbaye.be
-* http://www.ulm-avernas.be
-* https://en.wikipedia.org/wiki/Avernas-le-Bauduin_Airport
-* http://www.bulmf.be/pdf/ulip/EBAV.nl.pdf
-* https://skyvector.com/airport/EBAV/Hannut-Avernas-Le-Bauduin-Airport
+* http://www.aero-hesbaye.be - Aero Club de Hesbaye
+* https://skyvector.com/airport/EBAV/Hannut-Avernas-Le-Bauduin-Airport - Airfield related info on Skyvector.
+* https://en.wikipedia.org/wiki/Avernas-le-Bauduin_Airport - Wiki page article about EBAV
 * https://www.belgocontrol.be/html/belgocontrol_static/eaip/eAIP_Next/pdf/EB_AD_2_EBAV_en.pdf
-* https://vimeo.com/62620478
-* https://www.youtube.com/watch?v=5mvbGn53S6c
-* https://grfilms.net/v-tecnam-p92-ebav-avernas-michael-NcXm7Pi6lEE.html
+* https://vimeo.com/62620478 - A very nice video (duration:  43:35) - Sunset over Avernas - EBAV
+* https://www.youtube.com/watch?v=5mvbGn53S6c - Video with a few touch and go's on EBAV with 2 Tecnam P92 Echo Classic (OO-H37 and OO-H05).
+* https://grfilms.net/v-tecnam-p92-ebav-avernas-michael-NcXm7Pi6lEE.html - Awesome video with a few touch and go's with a Tecnam P92 at EBAV
 
 # Screenshots
 
