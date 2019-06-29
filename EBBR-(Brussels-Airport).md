@@ -2,6 +2,8 @@ The [EBBR](./EBBR-(Brussels-Airport)) Brussels airport is really massive in Flig
 
 **This repository contains many more objects than what's currently available through TerraSync. Some parts of the [EBBR](./EBBR-(Brussels-Airport)) have been pushed to the TerraSync scenery server somewhere around 2015. The [EBBR](./EBBR-(Brussels-Airport)) airport has never been completely pushed it seems. The whole north and north west aren't available in FlightGear. There's also some glitches with flying objects in the TerraSync version.**
 
+_If you're new at this scenery, i strongly recommend you to take first a good flight with the ufo. It will permit you to take a closer look to the EBBR airport and it's surroundings._
+
 From the [EBBR](./EBBR-(Brussels-Airport)) airport you can quickly take some little flight to it's very close [EBGB](./EBGB-(Grimbergen)) airfield.
 
 Nice trips:
