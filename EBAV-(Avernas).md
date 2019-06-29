@@ -6,9 +6,6 @@
 
 Back in time when i started to develop this airfield, the runway wasn't in the apt.dat file. Used Taxidraw and made this tiny landingstrip. it and had send it. Now the runway is available with TerraSync :)
 
-![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBAV_01.png "EBAV")
-![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBAV_02.png "EBAV")
-
 # Resources
 
 See my real life flight video with a Tecnam P92 at EBAV. Yes you saw it right, the 3 try to land was the good one (PS: i wasn't flying, but a student):
@@ -26,3 +23,8 @@ Airfield related resources:
 * https://vimeo.com/62620478
 * https://www.youtube.com/watch?v=5mvbGn53S6c
 * https://grfilms.net/v-tecnam-p92-ebav-avernas-michael-NcXm7Pi6lEE.html
+
+# Screenshots
+
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBAV_01.png "EBAV")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBAV_02.png "EBAV")
