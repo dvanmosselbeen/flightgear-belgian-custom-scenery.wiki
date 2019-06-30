@@ -1,6 +1,8 @@
 **FIXME:**
+
  * Not yet availlable with TerraSync.
  * Objects that are currently available with TerraSync at EBAV aren't right. Need to verify and cleanup the stg files. 
+ * Looks like there's 2 different landing strips or the scenery needs an update. Check the different video links here below and compare with my flight video. Check also on Google Earth.
 
 # Background information
 
@@ -8,13 +10,14 @@ Back in time when i started to develop this airfield, the runway wasn't in the a
 
 # Recomended Aircrafts
 
-* Tecnam P92
+* Tecnam P92 - See this (French) forum topic about the Tecnam P92 ULM development: http://equipe-flightgear.forumactif.com/t474-tecnam-p92-echo See here to download it: http://pattenflightgear.wifeo.com/tecnam-p92-echo.php
 
 # Resources
 
-See my real life flight video with a Tecnam P92 at EBAV. Yes you saw it right, the 3 try to land was the good one (PS: i wasn't flying, but a student):
-* https://www.youtube.com/watch?v=CUwFk25uZug (Part 1)
-* https://www.youtube.com/watch?v=33-7OD765hA (Part 2)
+See my real life flight video with a Tecnam P92 (OO-G70) at EBAV. Yes you saw it right, the 3 try to land was the good one (PS: i wasn't flying, but a student):
+
+* https://www.youtube.com/watch?v=CUwFk25uZug - My Tecnam P92 (OO-G70) flight at EBAV (Part 1/2)
+* https://www.youtube.com/watch?v=33-7OD765hA - My Tecnam P92 (OO-G70) flight at EBAV (Part 2/2)
 
 Airfield related resources:
 
