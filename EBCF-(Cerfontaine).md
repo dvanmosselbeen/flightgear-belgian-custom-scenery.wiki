@@ -1,11 +1,17 @@
 This airfield is completely modeled. Some extra landmarks are place close to this airfield so that a flight experience would be as great as possible. This is some great and beautiful location and ideal for little aircraft's.
 
+_On the technical part of the modeling (see the blender source file), i used a completely other method as i'm used to be for texturing._
+
+# Resources
+
+* https://www.cerfontaine-aerodrome.com/ - Official website of the airfield.
+* https://skyvector.com/airport/EBCF/Cerfontaine-Airport - EBCF on Skyvector.
+* https://ops.skeyes.be/html/belgocontrol_static/eaip/eAIP_Next/pdf/EB_AD_2_EBCF_en.pdf - 
+* https://www.youtube.com/watch?v=WmZCdxEwIZI - Video with a landing at EBCF and a view arround the airport. Very interesting.
+
+# Screenshots
+
 ![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBCF_01.png "EBCF")
 ![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBCF_02.png "EBCF")
 ![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBCF_03.png "EBCF")
 ![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBCF_04.png "EBCF")
-
-# RESOURCES
-
-* https://www.cerfontaine-aerodrome.com/
-* https://ops.skeyes.be/html/belgocontrol_static/eaip/eAIP_Next/pdf/EB_AD_2_EBCF_en.pdf
