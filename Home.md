@@ -1,4 +1,6 @@
-## Welcome to the Custom Belgian FlightGear Flight Simulator scenery wiki!
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/fgfs_belgian_scenery_presentation.png "FGFS Belgian Scenery Presentation pic")
+
+Welcome to the Custom Belgian FlightGear Flight Simulator scenery wiki!
 
 This repository contains custom Belgian scenery for the [FlightGear Flight simulator](http://www.flightgear.org). It mainly improve the default airports and airfields with objects but it's not limited too. For example, Brussels has a lot of buildings in this scenery :)
 
