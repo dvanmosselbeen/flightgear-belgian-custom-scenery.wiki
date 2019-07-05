@@ -1,5 +1,7 @@
 EBBL - Kleine Brogel is an militairy airbase
 
+**IMPORTANT EDIT: All is fine at EBBL. The buildings and all objects aren't below or flying over the ground anymore. All objects where at their good altitude. The issue was that the Terrain directory in this repo was out of date. I guess that i haven't pushed the customized terrains a few years ago. The Terrain directory is now in sync. All screenshots of EBBL needs to be redone as well as this wiki page.**
+
 *This airbase is pretty completed and the objects and their photorealistic
 textures are awesome, however, many objects are half under the ground. Probably
 due a mismatch with the newer ground elevation data. So most of the objects at
