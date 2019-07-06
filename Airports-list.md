@@ -25,6 +25,6 @@ This is the list of Belgian airports that are actually improved in this scenery.
 * [EBSG](./EBSG-(St.-Ghislain)) - St. Ghislain (95% done)
 * [EBSL](./EBSL-(Zutendaal)) - Zutendaal
 * [EBSP](./EBSP-(Spa)) - Spa
-* [EBSW](./EBSW-(Sint-Pieters-Leeuw-Heliport)) - Sint-Pieters-Leeuw (Heliport) (95% done)
+* [EBSW](./EBSW-(Sint-Pieters-Leeuw-Heliport)) - Sint-Pieters-Leeuw (Heliport) (100% done)
 * [EBTY](./EBTY-(Tournai-Maubray)) - Tournai Maubray (95% done)
 * [EBZW](./EBZW-(Zwartberg)) - Zwartberg
