@@ -50,4 +50,4 @@ You can easily contribute to this project in different ways. There is a dedicate
 
 # TODO
 
-* Update this custom scenery with the latest terrain available. Currently the terrain in this repository is outdated. More recent terrain is available with TerraSync.
+* Improve the whole Belgian Scenery :)
