@@ -43,11 +43,14 @@ On the website or the wiki of FlightGear you will find detailed information on h
 
 # Contribute to this scenery
 
-You can easily contribute to this project in different ways. There is a dedicated repository which contains all the source files used to create this scenery. This way it should be easy to learn "by watching".
+You can easily contribute to this project in different ways. You can test the scenery and report issues. Request features, document the project or even model scenery objects.
 
-* Take a closer look to the dedicated [flightgear-belgian-custom-scenery-src](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery-src) source repository which contains all source files.
-* Take also a look to the [dedicated Wiki page on the source repository](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery-src/wiki).
+ * **Report bugs**: See GitHub issue system for bug report and features request: https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/issues
+ * **Document the project**: See the wiki: https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery-src/wiki
+ * **Model objects**: See the source repository: https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery-src
 
 # TODO
 
 * Improve the whole Belgian Scenery :)
+* In the meantime, the documentation of this wiki should move to the FlightGear wiki.
+* Push the scenery to the TerraSync database.
