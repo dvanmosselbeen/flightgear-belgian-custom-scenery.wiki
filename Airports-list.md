@@ -8,9 +8,9 @@ This is the list of Belgian airports that are actually improved in this scenery.
 * [EBAL](./EBAL-(Aalst-Hospital-Helistrip-Heliport)) - Aalst Hospital helistrip. (Comming soon) (Blender draft model only)
 * [EBAV](./EBAV-(Avernas)) - Avernas (100% done)
 * [EBAW](./EBAW-(Antwerp-Deurne)) - Antwerp Deurne (60% done - Basic textures)
-* [EBBE](./EBBE-(Bauchevain)) - Bauchevain  (40% done - Only placed my generic hangar bunker)
+* [EBBE](./EBBE-(Bauchevain)) - Bauchevain  (40% done - Only placed my generic hangar bunker but that fill up a lot of blanc spaces on this airbase).
 * [EBBL](./EBBL-(Kleine-Brogel)) - Kleine-Brogel (98% done)
-* [EBBR](./EBBR-(Brussels-Airport)) - Brussels Airport (75% done - Bloatware region - Also look to all these buildings in Brussels and landmark.)
+* [EBBR](./EBBR-(Brussels-Airport)) - Brussels Airport (75% done - Bloatware region - Also look to all these buildings in Brussels and landmark).
 * [EBBY](./EBBY-(Baisy-Thy)) - Baisy-Thy (100% done)
 * [EBBZ](./EBBZ-(Buzet)) - Buzet (100% done)
 * [EBCF](./EBCF-(Cerfontaine)) - Cerfontaine (100% done)
@@ -18,13 +18,13 @@ This is the list of Belgian airports that are actually improved in this scenery.
 * [EBFN](./EBFN-(Koksijde)) - Koksijde (25% done - Base blocs only)
 * [EBFS](./EBFS-(Florennes)) - Florennes (25% done - Base blocs only)
 * [EBGB](./EBGB-(Grimbergen)) - Grimbergen (100% done)
-* [EBGG](./EBGG-(Geraarsbergen-Overboelare)) - Geraarsbergen Overboelare
-* [EBLE](./EBLE-(Sanicole)) - Sanicole
-* [EBLN](./EBLN-(Liernu)) - Liernu
+* [EBGG](./EBGG-(Geraarsbergen-Overboelare)) - Geraarsbergen Overboelare (Airport layout only - TaxiDraw)
+* [EBLE](./EBLE-(Sanicole)) - Sanicole (Airport layout only - TaxiDraw)
+* [EBLN](./EBLN-(Liernu)) - Liernu (Airport layout only - TaxiDraw)
 * [EBOS](./EBOS-(Oostende)) - Oostende (80% done)
 * [EBSG](./EBSG-(St.-Ghislain)) - St. Ghislain (100% done)
-* [EBSL](./EBSL-(Zutendaal)) - Zutendaal
-* [EBSP](./EBSP-(Spa)) - Spa
+* [EBSL](./EBSL-(Zutendaal)) - Zutendaal (Airport layout only - TaxiDraw)
+* [EBSP](./EBSP-(Spa)) - Spa (Airport layout only - TaxiDraw)
 * [EBSW](./EBSW-(Sint-Pieters-Leeuw-Heliport)) - Sint-Pieters-Leeuw (Heliport) (100% done)
 * [EBTY](./EBTY-(Tournai-Maubray)) - Tournai Maubray (100% done)
-* [EBZW](./EBZW-(Zwartberg)) - Zwartberg
+* [EBZW](./EBZW-(Zwartberg)) - Zwartberg (Airport layout only - TaxiDraw)
