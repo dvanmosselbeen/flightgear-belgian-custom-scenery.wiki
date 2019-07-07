@@ -21,7 +21,7 @@ This is the list of Belgian airports that are actually improved in this scenery.
 * [EBGG](./EBGG-(Geraarsbergen-Overboelare)) - Geraarsbergen Overboelare
 * [EBLE](./EBLE-(Sanicole)) - Sanicole
 * [EBLN](./EBLN-(Liernu)) - Liernu
-* [EBOS](./EBOS-(Oostende)) - Oostende (60% done)
+* [EBOS](./EBOS-(Oostende)) - Oostende (80% done)
 * [EBSG](./EBSG-(St.-Ghislain)) - St. Ghislain (100% done)
 * [EBSL](./EBSL-(Zutendaal)) - Zutendaal
 * [EBSP](./EBSP-(Spa)) - Spa
