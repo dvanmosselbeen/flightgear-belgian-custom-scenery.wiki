@@ -8,6 +8,8 @@ Back in time, i started to develop the Rans S-6S aircraft for FlgithGear. Actual
 
 The Rans S-6S aircraft is a light ULM that i really love. Even if i have almost lost my life several times with close to in-air collisions, i still love this aircraft.
 
+**Screenshots here are out of date !**
+
 ![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBZ_01.png "EBBZ")
 ![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBZ_02.png "EBBZ")
 ![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBZ_03.png "EBBZ")
