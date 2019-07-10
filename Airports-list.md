@@ -27,4 +27,5 @@ This is the list of Belgian airports that are actually improved in this scenery.
 * [EBSP](./EBSP-(Spa)) - Spa (Airport layout only - TaxiDraw)
 * [EBSW](./EBSW-(Sint-Pieters-Leeuw-Heliport)) - Sint-Pieters-Leeuw (Heliport) (100% done)
 * [EBTY](./EBTY-(Tournai-Maubray)) - Tournai Maubray (100% done)
+* [EBZH](./EBZH-(Kiewit)) - Kiewit (base blocs only)
 * [EBZW](./EBZW-(Zwartberg)) - Zwartberg (Airport layout only - TaxiDraw)
