@@ -15,9 +15,9 @@
    width="614.40002"
    height="245.75999"
    viewBox="0 0 614.40002 245.75999"
-   sodipodi:docname="FGFS_Belgian_scenery_presentation.svg"
+   sodipodi:docname="fgfs_belgian_scenery_presentation.svg"
    inkscape:version="0.92.4 (5da689c313, 2019-01-14)"
-   inkscape:export-filename="C:\Users\david\Desktop\fgfs_belgian_scenery_presentation.png"
+   inkscape:export-filename="C:\Users\david\Documents\Git_Sources\flightgear-belgian-custom-scenery.wiki\screenshots\fgfs_belgian_scenery_presentation.png"
    inkscape:export-xdpi="160.15625"
    inkscape:export-ydpi="160.15625">
   <metadata
@@ -48,8 +48,8 @@
      id="namedview4"
      showgrid="false"
      inkscape:zoom="1.3212216"
-     inkscape:cx="418.09906"
-     inkscape:cy="28.396255"
+     inkscape:cx="295.48526"
+     inkscape:cy="206.93487"
      inkscape:window-x="-8"
      inkscape:window-y="-8"
      inkscape:window-maximized="1"
@@ -71,41 +71,56 @@
   </g>
   <g
      inkscape:groupmode="layer"
+     id="layer4"
+     inkscape:label="bg"
+     style="display:inline">
+    <image
+       sodipodi:absref="C:\Users\david\Documents\Git_Sources\flightgear-belgian-custom-scenery.wiki\screenshots\EBSW_01.jpg"
+       xlink:href="EBSW_01.jpg"
+       y="-81.337959"
+       x="0"
+       id="image40"
+       preserveAspectRatio="none"
+       height="327.09796"
+       width="617.42755" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
      id="layer2"
      inkscape:label="Text">
     <text
        xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:40px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:#4d4d4d;"
-       x="317.06458"
-       y="181.4256"
+       style="font-style:normal;font-weight:normal;font-size:40px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:#cccccc;"
+       x="25.667583"
+       y="34.591789"
        id="text31"><tspan
          sodipodi:role="line"
-         x="317.06458"
-         y="181.4256"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:26.66666603px;line-height:0;font-family:Impact;-inkscape-font-specification:Impact;direction:ltr;fill:#000000;stroke:#4d4d4d;"
+         x="25.667583"
+         y="34.591789"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:26.66666603px;line-height:0;font-family:Impact;-inkscape-font-specification:Impact;direction:ltr;fill:#000000;stroke:#cccccc;"
          id="tspan37">Custom Belgian Scenery</tspan></text>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:12.54712868px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.31367821;"
-       x="407.36606"
-       y="228.00726"
+       style="font-style:normal;font-weight:normal;font-size:12.54712868px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.31367821;"
+       x="115.96906"
+       y="81.173454"
        id="text35"><tspan
          sodipodi:role="line"
          id="tspan33"
-         x="407.36606"
-         y="228.00726"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Impact;-inkscape-font-specification:Impact;fill:#000000;stroke:#4d4d4d;stroke-width:0.31367821;">Work in Progress</tspan></text>
+         x="115.96906"
+         y="81.173454"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Impact;-inkscape-font-specification:Impact;fill:#ffffff;stroke:#4d4d4d;stroke-width:0.31367821;">Work in Progress</tspan></text>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:40px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:#4d4d4d;"
-       x="302.75012"
-       y="209.42999"
+       style="font-style:normal;font-weight:normal;font-size:40px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:#4d4d4d"
+       x="11.35313"
+       y="62.596184"
        id="text41"><tspan
          sodipodi:role="line"
          id="tspan39"
-         x="302.75012"
-         y="209.42999"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:24px;font-family:Impact;-inkscape-font-specification:Impact;stroke:#4d4d4d;fill:#ffffff;">For FlightGear Flight Simulator</tspan></text>
+         x="11.35313"
+         y="62.596184"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:24px;font-family:Impact;-inkscape-font-specification:Impact;fill:#ffffff;stroke:#4d4d4d">For FlightGear Flight Simulator</tspan></text>
   </g>
   <g
      inkscape:groupmode="layer"
