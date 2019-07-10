@@ -1,6 +1,13 @@
 The EBGB airfield is a very little airfield very close to [EBBR (Brussels)](EBBR-(./Brussels-Airport)). It's the ideal airfield if you want to fly around Brussels !
 
-# RESOURCES
+**Screenshots are outdated here !**
+
+# Special features at EBGB
+
+ * You can refuel at the pump.
+ * You can open the doors of the big round hangar.
+
+# Resources
 * http://www.rvg.be
 * http://www.vliegclub-grimbergen.be
 * https://en.wikipedia.org/wiki/Grimbergen_Airfield
