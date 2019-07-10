@@ -17,6 +17,8 @@ It's very tricky to fly at EBBZ. A map tells more than words (sorry for the flas
 
 ![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBZ_in_FG_v2.jpg "EBBZ")
 
+_To get a bigger map, right click on the image and open the image in a new window._
+
 # Resources
 
 * https://www.hangarflying.eu/2018/09/buzet-le-renouveau-du-plus-ancien-ulmodrome-belge/
