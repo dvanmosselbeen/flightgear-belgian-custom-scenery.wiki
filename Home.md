@@ -51,7 +51,8 @@ You can easily contribute to this project in different ways. You can test the sc
 
 # TODO
 
+* Update this scenery technically to match current FlightGear requirements.
 * Improve the whole Belgian Scenery :)
 * In the meantime, the documentation of this wiki should move to the FlightGear wiki.
 * Push the scenery to the TerraSync database.
-* For a full list of TODO's (and issues): checkout the issue on this repository: https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/issues
+* For a full list of TODO's (and issues): checkout the issue system on github: https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/issues
