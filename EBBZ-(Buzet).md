@@ -4,11 +4,13 @@ This airfield is very close to the [EBBY (Baisy Thy)](./EBBY---Baisy-Thy) airfie
 
 I'm proud to tell that i already did a few real life flights there with a Rans S-6S. Even more if i tell you that my flights was with the big boss :) The employees on this airfields are very kindfull, a true family business with an attractive spirit. The fact i flew with the big boss, is that i'm to heavy. The instructor with who i was supposed to do my flights is also heavy.
 
-Back in time, i started to develop the Rans S-6S aircraft for FlgithGear. Actually the aircraft is it's early stage and there's still a few glitches atm. However it flies well and you can already enjoy some flights with it. You can download and follow the development of the Rans S-6S aircraft here: https://github.com/dvanmosselbeen/Rans-S-6S
+Back in time, i started to develop the Rans S-6S aircraft for FlgithGear. This is some little ULM i really like. You can download and follow the development of the Rans S-6S aircraft here: https://github.com/dvanmosselbeen/Rans-S-6S
 
 If you make use of the Rans S6S at EBBZ, then i strongly recommend this nice parking spot: --lat=50.543762 --lon=4.380664 --altitude=527.23 --heading=160
 
 _The Rans S-6S aircraft is a light ULM that i really love. Even if i have almost lost my life several times with close to in-air collisions, but still, i love this aircraft very much._
+
+![alt text](https://github.com/dvanmosselbeen/Rans-S-6S/blob/master/Rans_S-6S/Previews/Rans_S-6S-preview0.jpg "Rans S-6S Cockpit")
 
 ![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBZ_01.jpg "EBBZ")
 ![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBBZ_02.jpg "EBBZ")
