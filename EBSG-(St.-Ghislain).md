@@ -11,5 +11,5 @@ This little airfield is completely modeled and available in FlightGear :)
 
 # RESOURCES
 
- * http://www.aeroclub-borinage.be - Aeroclub operating at EBSG
- * http://www.aerodromecafe.be - Bar at EBSG
+ * http://www.aeroclub-mons-borinage.be/ - Aeroclub operating at EBSG
+ * https://en.wikipedia.org/wiki/Saint-Ghislain_Airport
