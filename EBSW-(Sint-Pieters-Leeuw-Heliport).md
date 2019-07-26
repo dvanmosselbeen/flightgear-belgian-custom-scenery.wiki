@@ -12,4 +12,5 @@ Take off close to Brussels and visit the whole city with your awesome heli !
 
 # RESOURCES
 
- * http://www.gcmap.com/airport/EBSW
+* http://www.gcmap.com/airport/EBSW
+* https://maps.openaip.net/?lat=50.764444444444&lon=4.2202777777778&destination=https://www.openaip.net/node/142237
