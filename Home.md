@@ -20,21 +20,40 @@ As of now, 28 March 2018, the old subversion repository [1] has been imported to
 
 # Download
 
-**Some parts of the Belgian FGFS scenery are already available to download in-game. However, as the Belgian FGFS scenery is a long term project and constantly in development, to make use of the latest version, you need to make use of this repository.**
+**Some parts of the Belgian FGFS scenery are already available to download in-game with TerraSync. However, as the Belgian FGFS scenery is a long term project and constantly in development, and many things are outdated in TerraSync. So to make use of the latest features, you need to make use of this repository.**
 
-We strongly recommend to use this "development" version and to clone this git repository as this would be easier to get your local copy up to date. After all, all you want is to have the latest and greatest features. However, like this is a development version, expect that it will break at some point.
+You can download this scenery in 2 different ways. You can [download this scenery in a zip file](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/archive/master.zip) or by using a tool which we call Git. If you don't know what Git is, then you can in first instance download the scenery as a zip file and regularly come back here to manually download the latest updates.
 
-You can [download this scenery in a zip file](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/archive/master.zip), or clone the git repository.
+We strongly recommend to use this "development" version through the tool Git and to clone this git repository as this would be easier to get your local copy up to date. After all, all you want is to have the latest and greatest features. However, like this is a development version, expect that it will break at some point.
 
-<pre>
-git clone https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery.git
-</pre>
+## How to user our repository and git ?
+
+Clone our repository on GitHub.com to our machine locally:
+<pre>git clone https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery.git</pre>
+
+Change into the "flightgear-belgian-custom-scenery" directory:
+<pre>cd flightgear-belgian-custom-scenery</pre>
 
 To update your local copy:
 
-<pre>
-git pull
-</pre>
+<pre>git pull</pre>
+
+Make chances to your files (modify, add, delete ...)
+
+Stage the changed files:
+<pre>git add fileName</pre>
+
+Get the status of your local repo:
+<pre>git status</pre>
+
+Take a snapshot of the staging area (anything that's been added):
+<pre>git commit -m "My git log message"</pre>
+
+Push changes to github: 
+<pre>git push</pre>
+
+For more information read the Git Handbook:
+https://guides.github.com/introduction/git-handbook/
 
 # Setup
 There's nothing to setup. You will only have to tell FlightGear to look up for this particular scenery. Telling FlightGear to use this scenery depend on the tools you use (if you use the graphical launcher or start up FlightGear from the command line).
