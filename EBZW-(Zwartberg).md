@@ -1,6 +1,6 @@
-Screenshot is outdated. Draw the base shapes of the buildings and have placed them on the scenery.
+At this stage, the EBZW airfield only has the base blocs available.
 
-![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBZW_01.png "EBZW")
+![alt text](https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/wiki/screenshots/EBZW_01.jpg "EBZW")
 
 # RESOURCES
 
