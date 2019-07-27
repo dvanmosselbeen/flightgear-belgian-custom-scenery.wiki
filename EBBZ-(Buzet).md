@@ -29,3 +29,4 @@ _To get a bigger map, right click on the image and open the image in a new windo
 
 * https://www.confluence.be/historique?lang=en
 * https://www.hangarflying.eu/2018/09/buzet-le-renouveau-du-plus-ancien-ulmodrome-belge/
+* https://maps.openaip.net/?lat=50.542&lon=4.381&destination=https://www.openaip.net/node/142225
