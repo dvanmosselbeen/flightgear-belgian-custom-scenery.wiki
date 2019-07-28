@@ -1,6 +1,6 @@
 **FIXME:**
  
- * Looks like there's 2 different landing strips or the scenery needs an update. Check the different video links here below and compare with my flight video. Check also on Google Earth.
+ * Looks like there's 2 different landing strips now and the scenery needs an update. Check the different video links here below and compare with my flight video. An issue has been created for the missing runway: https://github.com/dvanmosselbeen/flightgear-belgian-custom-scenery/issues/40
 
 # Background information
 
