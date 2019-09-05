@@ -1,5 +1,7 @@
 
-# Airports
+# Airports List
+
+## Modeled airport
 
 This is the list of Belgian airports that are actually improved in this scenery.
 
@@ -16,6 +18,7 @@ This is the list of Belgian airports that are actually improved in this scenery.
 * [EBCF](./EBCF-(Cerfontaine)) - Cerfontaine (100% done)
 * [EBCI](./EBCI-(Brussels-South-Charleroi)) - Brussels South (Charleroi) (40% done - very basic texturing)
 * [EBFN](./EBFN-(Koksijde)) - Koksijde (25% done - Base blocs only)
+* [EBEU](./EBEU.md) - Heliport on top of the building (90% done)
 * [EBFS](./EBFS-(Florennes)) - Florennes (25% done - Base blocs only)
 * [EBGB](./EBGB-(Grimbergen)) - Grimbergen (100% done)
 * [EBGG](./EBGG-(Geraarsbergen-Overboelare)) - Geraarsbergen Overboelare (Airport layout only - TaxiDraw)
@@ -29,3 +32,19 @@ This is the list of Belgian airports that are actually improved in this scenery.
 * [EBTY](./EBTY-(Tournai-Maubray)) - Tournai Maubray (100% done)
 * [EBZH](./EBZH-(Kiewit)) - Kiewit (base blocs only)
 * [EBZW](./EBZW-(Zwartberg)) - Zwartberg (Airport layout only - TaxiDraw)
+
+## Landmarks
+
+* Brussels
+* Le Lac de l'eau de l'heure.
+
+# Other know airfields and heliports not yet modelled
+
+Not yet developed.
+
+* EBME - Heliport
+* EBUB - Heliport
+* EBUG - Heliport
+* EBVU - Heliport
+
+--lat=50.841998 --lon=4.382298 --altitude=342.81 --heading=179.0
