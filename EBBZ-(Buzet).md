@@ -106,6 +106,14 @@ This is a little demonstration video of the Rans S-6S at EBBZ:
 
 [![EBBZ (Buzet) video](http://img.youtube.com/vi/zu3-CPzLRho/0.jpg)](http://www.youtube.com/watch?v=zu3-CPzLRho "EBBZ (Buzet) video")
 
+A flight with a Robinson R44 helicopter at EBBZ (Buzet)
+
+[![EBBZ (Buzet) video](http://img.youtube.com/vi/jZ8KrIyxaCg/0.jpg)](https://www.youtube.com/watch?v=jZ8KrIyxaCg "EBBZ (Buzet) video")
+
+Quick ufo flight to show EBBZ, EBTY, EBAV, EBBL
+
+[![EBBZ (Buzet) video](http://img.youtube.com/vi/xcV6TpLFyAs/0.jpg)](https://www.youtube.com/watch?v=xcV6TpLFyAs "EBBZ (Buzet) video")
+
 ## Screenshots
 
 The Rans S-6S at EBBZ:
