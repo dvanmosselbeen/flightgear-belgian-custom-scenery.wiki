@@ -20,3 +20,4 @@ And very close you have the barrage des lac de l'eau d'heure landmark and a few 
 * https://skyvector.com/airport/EBCF/Cerfontaine-Airport - EBCF on Skyvector.
 * https://ops.skeyes.be/html/belgocontrol_static/eaip/eAIP_Next/pdf/EB_AD_2_EBCF_en.pdf - 
 * https://www.youtube.com/watch?v=WmZCdxEwIZI - Video with a landing at EBCF and a view around the airport. Very interesting.
+* https://ops.skeyes.be/html/belgocontrol_static/eaip/eAIP_Main/html/eAIP/EB-AD-2.EBEH-en-GB.html - EBEH — HYDROBASE DE L’EAU D’HEURE
