@@ -2,6 +2,7 @@
 # Table of Contents
 
 * [Introduction](#introduction)
+* [Latest changes at the EBBZ (Buzet) airfield](#latest-changes-at-the-ebbz-buzet-airfield)
 * [Background Information](#background-information)
 * [Airfield Information](#airfield-information)
 * [Usage](#usage)
@@ -18,21 +19,28 @@
 
 # Introduction
 
-_**According to [this source](https://www.hangarflying.eu/2018/09/buzet-le-renouveau-du-plus-ancien-ulmodrome-belge/) and [this source](https://www.confluence.be/historique?lang=en), EBBZ (Buzet), the company SCRL Confluence has been sold and has a new owner since 2016. Since then, many changes have been applied to the EBBZ airfield these last few years. There seems to be some other projects plans going on so we expect some changes in a near future. To resume the new changes so far; a new (prefab container style) control tower, 2 new  concrete helipads. Whereas one is used to expose a static Fouga CM170 Magister N° 532, code 313-DH aircraft since 17/07/2017 and the second one for helicopters like the Robinson R44 and the Guimbal Cabri which are now used to tour in Belgium. The airfield has more vegetation now. The runway has also doubled of its lengths and changed it's position by a degree. It was 16/34 and now it is 15/33 and is 448x40m long [according to this source](https://www.confluence.be/infos-aero?lang=fr). It is also a slightly more further away of the airfield buildings. Giving a little more room to taxi or to park.**_
-
-_**This is very bad news. Of course because the airport layout needs to be redone and the Terrain needs to be regenerated. Which isn't in my hands. I can do it on my own side and provide these new Terrain information in this repository like i did in the past. But that is `Terrain` data that the TerraSync server doesn't accept and we are stuck to wait to the next scenery world regeneration. Working with 2 different Terrains data sets is to hard to maintain as the elevation data change slightly each time we generate terrains. But the biggest bad news in my opinion is that this little airfield lost it's very challenging aspect with that tiny runway it had.**_
-
-_**The EBBZ (Buzet) airfield has been updated to match the current real life status. Except that the runway hasn't been updated  yet. The new runway changes will be (hopefully) there with the next scenery world rebuild. For the moment, 2 markers have been set to indicate the start and end of the future 15/33 runway change. Also the static aircraft at EBBZ should be replaced by a Fouga (but we don't have one in FlightGear yet).**_
-
-`EBBZ (Buzet)` is a very little airfield, the oldest and first official ULM airfield of Belgium (1982). Where you can practice different types of light sport aviation activities.
+The EBBZ (Buzet) is a very little airfield, the oldest and first official ULM airfield of Belgium (1982). Where you can practice different types of light sport aviation activities.
 
 This airfield is next to the [EBBY (Baisy Thy)](./EBBY---Baisy-Thy) airfield and close the [EBCI (Brussels South Charleroi)](../EBCI-(Brussels-South-Charleroi)) airport. The heliport [EBSW (Sint-Pieters-Leeuw)](EBSW-(Sint-Pieters-Leeuw-Heliport)) and the capital of Belgium, Brussels are also very close too.
  
- It's actually very tight to fly in the EBBZ airspace due the proximity of all other airports surrounding EBBZ. The EBBZ circuit is very challenging and very interesting exercise for pilots. 
+ It's actually very tight to fly in the EBBZ airspace due the proximity of all other airfields and airports surrounding EBBZ. The EBBZ circuit is very challenging and very interesting exercise for pilots. 
+ 
+# Latest changes at the EBBZ (Buzet) airfield
+
+According to [this source](https://www.hangarflying.eu/2018/09/buzet-le-renouveau-du-plus-ancien-ulmodrome-belge/) and [this source](https://www.confluence.be/historique?lang=en), the EBBZ (Buzet) airfield, the company SCRL Confluence has been sold and has a new owner since 2016. Since then, many changes have been applied to the EBBZ airfield these last few years. There seems to be some other projects plans going on so we can expect some changes in a near future. To resume the new changes so far:
+
+* A new (prefab container style) control tower.
+* 2 new  concrete helipads. Whereas one is used to expose a static Fouga CM170 Magister N° 532, code 313-DH aircraft since 17/07/2017 and the second one for helicopters like the Robinson R44 and the Guimbal Cabri which are now used to tour in Belgium.
+* The airfield has more vegetation now. 
+* The runway has also doubled of its lengths and changed it's position by a degree. It was 16/34 and now it is 15/33 and is 448x40m long [according to this source](https://www.confluence.be/infos-aero?lang=fr). It is also a slightly more further away of the airfield buildings. Giving a little more room to add in a proper taxi way and to park.
+
+_**For FlightGear, this is very bad news. Of course because the airport layout needs to be redone and the Terrain needs to be regenerated. Which isn't in my hands. I can do it on my own side and provide these new Terrain information in this repository like i did in the past. But that is `Terrain` data that the TerraSync server doesn't accept and we are stuck to wait to the next scenery world regeneration. Working with 2 different Terrains data sets is to hard to maintain as the elevation data change slightly each time we generate terrains. But the biggest bad news in my opinion is that this little airfield lost it's very challenging aspect with that tiny runway it had.**_
+
+_**The EBBZ (Buzet) airfield 3D objects has been updated to match the current real life status. Except that the runway hasn't been updated  yet. The new runway changes will be (hopefully) there with the next scenery world rebuild. For the moment, 2 markers have been set to indicate the start and end of the future 15/33 runway change. Also the static aircraft at EBBZ should be replaced by a Fouga (but we don't have one in FlightGear yet). The new airfield layout is already available, only for X-Plane for the moment.**_
 
 # Background Information
 
-I'm proud to tell that i already did a few real life flights there with a Rans S-6S. Even more if i tell you that my flights was with the previous big boss of the airfield :) The employees on this airfields are very kind full, a true family business with an attractive spirit. The fact i flew with the (previous) big boss, is that i'm to heavy. The instructor with who i was supposed to do my flights is also heavy.
+I'm proud to tell that i already did a few real life flights there with a Rans S-6S. Even more if i tell you that my flights was with one of the previous big boss of the airfield :) The employees on this airfields are very kind full, a true family business with an attractive spirit. The fact i flew with the (previous) big boss, is that i'm to heavy. The instructor with who i was supposed to do my flights is also heavy.
 
 Back in time, i started to develop the Rans S-6S aircraft for FlgithGear. This is some little ULM i really like and recently i decided to continue the development of this awesome ULM. You can download and follow the development of the Rans S-6S aircraft here on the GitHub project page: https://github.com/dvanmosselbeen/Rans-S-6S
 
